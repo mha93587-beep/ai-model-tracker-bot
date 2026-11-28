@@ -734,3 +734,6 @@ hf_model_BAAI/Innata-0-WAM-RoboDojo
 hf_model_BAAI/Innata-0-WAM-RoboCasa365
 hf_model_BAAI/Innata-0-Understanding
 hf_model_BAAI/Innata-0-ACWM
+https://blogs.nvidia.com/?p=100151
+https://techcrunch.com/?p=3192803
+https://techcrunch.com/?p=3190829
