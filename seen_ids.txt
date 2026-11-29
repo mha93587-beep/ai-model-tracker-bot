@@ -738,3 +738,6 @@ https://blogs.nvidia.com/?p=100151
 https://techcrunch.com/?p=3192803
 https://techcrunch.com/?p=3190829
 https://huggingface.co/blog/video-trainium3
+hf_model_microsoft/CogACT2-RoboTwin-CleanRandom
+hf_model_microsoft/CogACT2-RoboTwin-Clean
+hf_model_microsoft/CogACT2-LIBERO
