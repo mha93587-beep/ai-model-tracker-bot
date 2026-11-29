@@ -737,3 +737,4 @@ hf_model_BAAI/Innata-0-ACWM
 https://blogs.nvidia.com/?p=100151
 https://techcrunch.com/?p=3192803
 https://techcrunch.com/?p=3190829
+https://huggingface.co/blog/video-trainium3
