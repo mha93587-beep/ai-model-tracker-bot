@@ -743,3 +743,10 @@ hf_model_microsoft/CogACT2-RoboTwin-Clean
 hf_model_microsoft/CogACT2-LIBERO
 tag:github.com,2008:Repository/658928958/v0.40.19
 hf_model_microsoft/CogACT2-RoboDojo
+tag:github.com,2008:Repository/658928958/v0.40.20-rc0
+hf_model_mistralai/Mistral-Multimodal-Embed-1B
+hf_model_stabilityai/sdxl-turbo_m1.0_npu
+hf_model_stabilityai/sdxl-base_m1.0_npu
+hf_model_stabilityai/stable-diffusion-3.5-medium_m1.0_npu
+hf_model_nvidia/CodonFM-Encodon-5B-CDWT-v1
+hf_model_nvidia/CodonFM-Encodon-5B-v1
