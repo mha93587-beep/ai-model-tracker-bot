@@ -741,3 +741,4 @@ https://huggingface.co/blog/video-trainium3
 hf_model_microsoft/CogACT2-RoboTwin-CleanRandom
 hf_model_microsoft/CogACT2-RoboTwin-Clean
 hf_model_microsoft/CogACT2-LIBERO
+tag:github.com,2008:Repository/658928958/v0.40.19
