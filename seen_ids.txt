@@ -750,3 +750,9 @@ hf_model_stabilityai/sdxl-base_m1.0_npu
 hf_model_stabilityai/stable-diffusion-3.5-medium_m1.0_npu
 hf_model_nvidia/CodonFM-Encodon-5B-CDWT-v1
 hf_model_nvidia/CodonFM-Encodon-5B-v1
+https://openai.com/business/customer-stories/netomi-2026
+https://openai.com/index/people-must-remain-in-control-of-the-future
+https://openai.com/business/customer-stories/smart-biz-it-dots
+hf_model_google/cellgemma-e4b
+hf_model_BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd
+hf_model_nvidia/Nemotron-3.5-Rerank-1B-NVFP4
