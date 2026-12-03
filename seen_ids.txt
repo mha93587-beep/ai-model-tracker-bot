@@ -756,3 +756,13 @@ https://openai.com/business/customer-stories/smart-biz-it-dots
 hf_model_google/cellgemma-e4b
 hf_model_BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd
 hf_model_nvidia/Nemotron-3.5-Rerank-1B-NVFP4
+https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
+https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+540dba46045344eff31cc9473cc6f6f34abb6aae
+c5d073b17a7b1633bbb00f7fcc63b00114dcd21c
+hf_model_microsoft/vermeer-L-esm6B-multiscale
+hf_model_microsoft/vermeer-L-CA
+hf_model_nvidia/Alpamayo2-Edge-Robotics
+hf_model_nvidia/MiniMax-H3-FP8
+hf_model_nvidia/MiniMax-H3-NVFP4
+hf_model_apple/dStreamer
