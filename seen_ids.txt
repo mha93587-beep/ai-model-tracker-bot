@@ -766,3 +766,12 @@ hf_model_nvidia/Alpamayo2-Edge-Robotics
 hf_model_nvidia/MiniMax-H3-FP8
 hf_model_nvidia/MiniMax-H3-NVFP4
 hf_model_apple/dStreamer
+https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/
+https://huggingface.co/blog/voice-code-bench
+6ddbba8d80cf5717e08c98c0a5c1063fa7122015
+e087561219f1e2654bc09dda850bd02364b0229a
+tag:github.com,2008:Repository/599547518/v0.35.0rc0
+hf_model_google/medgemma-2-26B-A4B-it
+hf_model_google/medgemma-2-E4B-it
