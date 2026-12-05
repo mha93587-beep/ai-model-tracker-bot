@@ -782,3 +782,6 @@ https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 hf_model_BAAI/VTLA_model
 https://blogs.nvidia.com/?p=100397
 hf_model_nvidia/asenavln-4b
+https://huggingface.co/blog/qvac/visionpsy2-blog
+hf_model_Qwen/Qwen4-35B-A3B-FP8
+hf_model_Qwen/Qwen4-35B-A3B
