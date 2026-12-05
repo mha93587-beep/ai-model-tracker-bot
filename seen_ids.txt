@@ -780,3 +780,5 @@ https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4
 https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 5d56ebb9b037b02c7283390bffa0d3adda984f96
 hf_model_BAAI/VTLA_model
+https://blogs.nvidia.com/?p=100397
+hf_model_nvidia/asenavln-4b
