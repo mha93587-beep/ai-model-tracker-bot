@@ -791,3 +791,8 @@ https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/pillsbury
 https://huggingface.co/blog/allenai/molmo3
 https://blogs.nvidia.com/?p=100431
+https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+https://blogs.nvidia.com/?p=100440
+tag:github.com,2008:Repository/658928958/v0.40.20-rc3
+hf_model_nvidia/failure-gen-yam-bimanual-inference
