@@ -802,3 +802,9 @@ https://blogs.nvidia.com/?p=100466
 https://blogs.nvidia.com/?p=100483
 tag:github.com,2008:Repository/658928958/v0.40.21-rc0
 tag:github.com,2008:Repository/658928958/v0.40.20
+tag:github.com,2008:Repository/658928958/v0.40.21
+hf_model_microsoft/Sico-GUI-9B
+hf_model_microsoft/Sico-GUI-4B
+hf_model_microsoft/Sico-GUI-2B
+hf_model_microsoft/Sico-GUI-0.8B
+hf_model_black-forest-labs/flung-8b
