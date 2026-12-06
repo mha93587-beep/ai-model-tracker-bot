@@ -796,3 +796,9 @@ https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2
 https://blogs.nvidia.com/?p=100440
 tag:github.com,2008:Repository/658928958/v0.40.20-rc3
 hf_model_nvidia/failure-gen-yam-bimanual-inference
+https://openai.com/business/customer-stories/sierra-internal-ai-codex
+https://huggingface.co/blog/qwen4
+https://blogs.nvidia.com/?p=100466
+https://blogs.nvidia.com/?p=100483
+tag:github.com,2008:Repository/658928958/v0.40.21-rc0
+tag:github.com,2008:Repository/658928958/v0.40.20
