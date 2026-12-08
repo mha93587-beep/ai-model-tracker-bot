@@ -813,3 +813,8 @@ https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 a8ccda9dcde055870b1edf09684bff2c25889d46
 tag:github.com,2008:Repository/599547518/v0.35.0rc1
 https://openai.com/index/joint-statement-recent-advances-cryptography
+tag:github.com,2008:Repository/658928958/v0.40.22-rc0
+hf_model_CohereLabs/cohere-transcribe-2.0-nano-vllm
+hf_model_CohereLabs/cohere-transcribe-2.0-vllm
+hf_model_CohereLabs/cohere-transcribe-2.0-nano
+hf_model_CohereLabs/cohere-transcribe-2.0
