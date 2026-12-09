@@ -820,3 +820,7 @@ hf_model_CohereLabs/cohere-transcribe-2.0-nano
 hf_model_CohereLabs/cohere-transcribe-2.0
 tag:github.com,2008:Repository/599547518/v0.35.0rc2
 https://huggingface.co/blog/harness-adapters-for-all
+https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+https://blogs.nvidia.com/?p=100509
+https://blogs.nvidia.com/?p=100514
+hf_model_google/magenta-realtime-3
