@@ -824,3 +824,5 @@ https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-eval
 https://blogs.nvidia.com/?p=100509
 https://blogs.nvidia.com/?p=100514
 hf_model_google/magenta-realtime-3
+https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+tag:github.com,2008:Repository/599547518/v0.35.0
