@@ -826,3 +826,7 @@ https://blogs.nvidia.com/?p=100514
 hf_model_google/magenta-realtime-3
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 tag:github.com,2008:Repository/599547518/v0.35.0
+https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+https://blogs.microsoft.com/?p=52563277
+https://blogs.nvidia.com/?p=100538
+tag:github.com,2008:Repository/658928958/v0.40.22-rc1
