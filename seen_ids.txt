@@ -831,3 +831,6 @@ https://blogs.microsoft.com/?p=52563277
 https://blogs.nvidia.com/?p=100538
 tag:github.com,2008:Repository/658928958/v0.40.22-rc1
 hf_model_BAAI/HAI
+https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+https://huggingface.co/blog/qvac/transcribepsy2
+hf_model_BAAI/VerdiWM
