@@ -856,3 +856,10 @@ e13922c07214153f62c242a20de438890a08e94a
 tag:github.com,2008:Repository/658928958/v0.40.22-rc2
 hf_model_microsoft/moge-3-vitg
 hf_model_CohereLabs/North-Mini-Code-1.0-dspark
+https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+4183c18dd958b3ac19109fa4bc1ac709ee30d22c
+tag:github.com,2008:Repository/658928958/v0.40.22
+hf_model_microsoft/moge-2-vitb-normal
+hf_model_microsoft/moge-2-vits-normal
+hf_model_microsoft/moge-2-vitl-normal
+hf_model_microsoft/moge-2-vitl
