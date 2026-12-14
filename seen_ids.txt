@@ -863,3 +863,6 @@ hf_model_microsoft/moge-2-vitb-normal
 hf_model_microsoft/moge-2-vits-normal
 hf_model_microsoft/moge-2-vitl-normal
 hf_model_microsoft/moge-2-vitl
+https://openai.com/index/introducing-gpt-6-3-astra
+hf_model_nvidia/EgoHand-v2-EA
+hf_model_nvidia/NV-KERMT-70M-v2-1
