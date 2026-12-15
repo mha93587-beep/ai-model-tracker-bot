@@ -868,3 +868,8 @@ hf_model_nvidia/EgoHand-v2-EA
 hf_model_nvidia/NV-KERMT-70M-v2-1
 hf_model_deepseek-ai/DeepSeek-V4.1-Flash-1214
 hf_model_nvidia/scenefields
+hf_model_nvidia/Amazon-FMR-Ergo-NVFP4
+hf_model_apple/simplefold2_confidence
+hf_model_apple/simplefold2_155m
+hf_model_apple/simplefold2_410m
+hf_model_apple/simplefold2_850m
