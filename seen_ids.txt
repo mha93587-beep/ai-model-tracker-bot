@@ -873,3 +873,8 @@ hf_model_apple/simplefold2_confidence
 hf_model_apple/simplefold2_155m
 hf_model_apple/simplefold2_410m
 hf_model_apple/simplefold2_850m
+https://engineering.fb.com/?p=25265
+https://blogs.nvidia.com/?p=100562
+d4661d793c1d115fbbeb9499b153ebad869686cc
+tag:github.com,2008:Repository/658928958/v0.40.23-rc0
+hf_model_nvidia/Qwen4-35B-A3B-NVFP4
