@@ -879,3 +879,5 @@ d4661d793c1d115fbbeb9499b153ebad869686cc
 tag:github.com,2008:Repository/658928958/v0.40.23-rc0
 hf_model_nvidia/Qwen4-35B-A3B-NVFP4
 hf_model_apple/FLiTo
+https://openai.com/index/enterprise-ai-in-2027
+tag:github.com,2008:Repository/599547518/v0.36.0rc0
