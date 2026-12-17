@@ -882,3 +882,8 @@ hf_model_apple/FLiTo
 https://openai.com/index/enterprise-ai-in-2027
 tag:github.com,2008:Repository/599547518/v0.36.0rc0
 https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+https://openai.com/index/the-judgement-bubble
+hf_model_google/gnm-v4
