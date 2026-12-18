@@ -899,3 +899,5 @@ hf_model_google/glr-v4
 hf_model_google/gnm-expression-mapper-v4
 https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
