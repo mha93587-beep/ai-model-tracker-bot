@@ -897,3 +897,5 @@ hf_model_mistralai/NemoChonk-Flash-422B-A24B-Preview
 hf_model_google/gmr-v4
 hf_model_google/glr-v4
 hf_model_google/gnm-expression-mapper-v4
+https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
