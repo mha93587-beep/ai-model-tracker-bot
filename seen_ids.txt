@@ -903,3 +903,4 @@ https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
 https://engineering.fb.com/?p=25315
 https://huggingface.co/blog/mapping-evaluation-ecosystem
+hf_model_BAAI/Tac-vla
