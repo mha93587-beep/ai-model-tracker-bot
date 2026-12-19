@@ -904,3 +904,4 @@ https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-l
 https://engineering.fb.com/?p=25315
 https://huggingface.co/blog/mapping-evaluation-ecosystem
 hf_model_BAAI/Tac-vla
+https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
