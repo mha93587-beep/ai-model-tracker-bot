@@ -905,3 +905,7 @@ https://engineering.fb.com/?p=25315
 https://huggingface.co/blog/mapping-evaluation-ecosystem
 hf_model_BAAI/Tac-vla
 https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
+https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
+https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
+https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
+b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00
