@@ -922,3 +922,5 @@ https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
 tag:github.com,2008:Repository/658928958/v0.40.24
 hf_model_BAAI/Innata-0-Hand
 hf_model_nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+https://openai.com/index/human-oversight-of-ai-research
+tag:github.com,2008:Repository/599547518/v0.36.0rc1
