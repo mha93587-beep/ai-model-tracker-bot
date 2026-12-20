@@ -916,3 +916,9 @@ https://openai.com/business/customer-stories/qodo
 https://huggingface.co/blog/qwen4-harness-adapters
 tag:github.com,2008:Repository/658928958/v0.40.24-rc2
 tag:github.com,2008:Repository/658928958/v0.40.24-rc1
+https://openai.com/index/how-we-built-intelligent-ui
+https://openai.com/index/introducing-gpt-live-1-2
+https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
+tag:github.com,2008:Repository/658928958/v0.40.24
+hf_model_BAAI/Innata-0-Hand
+hf_model_nvidia/Nemotron-Labs-Cascade-3-30B-A3B
