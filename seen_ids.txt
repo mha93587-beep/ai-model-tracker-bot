@@ -911,3 +911,6 @@ https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00
 https://huggingface.co/blog/allenai/molmo3-vllm
 3c93f9470cf4fc8ce9fb7f663fa0007869695b0a
+https://openai.com/business/customer-stories/abundance-wealth-counselors
+https://openai.com/business/customer-stories/qodo
+https://huggingface.co/blog/qwen4-harness-adapters
