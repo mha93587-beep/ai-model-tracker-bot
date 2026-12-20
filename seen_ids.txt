@@ -914,3 +914,5 @@ https://huggingface.co/blog/allenai/molmo3-vllm
 https://openai.com/business/customer-stories/abundance-wealth-counselors
 https://openai.com/business/customer-stories/qodo
 https://huggingface.co/blog/qwen4-harness-adapters
+tag:github.com,2008:Repository/658928958/v0.40.24-rc2
+tag:github.com,2008:Repository/658928958/v0.40.24-rc1
