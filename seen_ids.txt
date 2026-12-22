@@ -931,3 +931,5 @@ https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
 tag:github.com,2008:Repository/658928958/v0.40.25-rc0
 tag:github.com,2008:Repository/658928958/v0.40.25
 hf_model_nvidia/Qwen4-35B-A3B-FP4-Local
+hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4
+hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
