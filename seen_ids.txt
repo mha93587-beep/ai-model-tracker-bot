@@ -934,3 +934,5 @@ hf_model_nvidia/Qwen4-35B-A3B-FP4-Local
 hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4
 hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
 https://openai.com/index/gpt-ada-physics
+https://openai.com/index/voyager
+hf_model_BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ
