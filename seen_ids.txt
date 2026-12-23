@@ -936,3 +936,6 @@ hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
 https://openai.com/index/gpt-ada-physics
 https://openai.com/index/voyager
 hf_model_BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ
+https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
+https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
