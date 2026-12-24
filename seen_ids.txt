@@ -942,3 +942,5 @@ https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-micr
 https://openai.com/index/opening-an-openai-office-in-canada
 https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
 https://openai.com/index/openai-safety-cases-update
+https://openai.com/index/chatgpt-financial-services-updates
+hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
