@@ -939,3 +939,4 @@ hf_model_BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ
 https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
 https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+https://openai.com/index/opening-an-openai-office-in-canada
