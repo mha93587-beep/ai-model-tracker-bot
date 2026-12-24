@@ -940,3 +940,5 @@ https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
 https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 https://openai.com/index/opening-an-openai-office-in-canada
+https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+https://openai.com/index/openai-safety-cases-update
