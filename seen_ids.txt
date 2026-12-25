@@ -948,3 +948,5 @@ https://openai.com/index/animating-worlds
 https://openai.com/index/surprising-agent-behavior-in-eim1
 c555e402a3d99a45a136bd93eb21cb03724109c9
 hf_model_BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN
+ae039921a6b38b3a66b537ca2038c918b3e9bbe6
+https://techcrunch.com/?p=3203045
