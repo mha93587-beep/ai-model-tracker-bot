@@ -944,3 +944,6 @@ https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
 https://openai.com/index/openai-safety-cases-update
 https://openai.com/index/chatgpt-financial-services-updates
 hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+https://openai.com/index/animating-worlds
+https://openai.com/index/surprising-agent-behavior-in-eim1
+c555e402a3d99a45a136bd93eb21cb03724109c9
