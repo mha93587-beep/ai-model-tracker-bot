@@ -947,3 +947,4 @@ hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
 https://openai.com/index/animating-worlds
 https://openai.com/index/surprising-agent-behavior-in-eim1
 c555e402a3d99a45a136bd93eb21cb03724109c9
+hf_model_BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN
