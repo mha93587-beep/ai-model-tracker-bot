@@ -957,3 +957,5 @@ d2b1ee129f23d5b8f96626300f1e9ac290adc6ec
 tag:github.com,2008:Repository/658928958/v0.40.26-rc1
 tag:github.com,2008:Repository/658928958/v0.40.26-rc0
 tag:github.com,2008:Repository/599547518/v0.36.0rc2
+https://techcrunch.com/?p=3203041
+https://techcrunch.com/?p=3203144
