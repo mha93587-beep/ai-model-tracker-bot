@@ -950,3 +950,6 @@ c555e402a3d99a45a136bd93eb21cb03724109c9
 hf_model_BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN
 ae039921a6b38b3a66b537ca2038c918b3e9bbe6
 https://techcrunch.com/?p=3203045
+56b2b33d59216eca0aefce56696c16d63d7baf3a
+c7317fdd04e692e5e911db87d387b3f54afe5bcd
+https://techcrunch.com/?p=3203388
