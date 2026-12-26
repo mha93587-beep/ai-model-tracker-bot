@@ -953,3 +953,6 @@ https://techcrunch.com/?p=3203045
 56b2b33d59216eca0aefce56696c16d63d7baf3a
 c7317fdd04e692e5e911db87d387b3f54afe5bcd
 https://techcrunch.com/?p=3203388
+d2b1ee129f23d5b8f96626300f1e9ac290adc6ec
+tag:github.com,2008:Repository/658928958/v0.40.26-rc1
+tag:github.com,2008:Repository/658928958/v0.40.26-rc0
