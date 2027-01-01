@@ -969,3 +969,8 @@ hf_model_nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF
 https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
 https://techcrunch.com/?p=2942343
+https://huggingface.co/blog/agentic-resource-discovery
+https://techcrunch.com/?p=3203884
+https://techcrunch.com/?p=3203609
+tag:github.com,2008:Repository/658928958/v0.41.0-rc1
+tag:github.com,2008:Repository/658928958/v0.41.0-rc0
